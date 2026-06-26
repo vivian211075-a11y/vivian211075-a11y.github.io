@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mira Chen 的個人電子名片與自我介紹網站">
+  <title>Mira Chen | 個人電子名片</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <span class="brand-dot">MC</span>
+      <span>Mira Chen</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#milestones" data-i18n="navMilestones">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="toolbar">
+      <button class="pill-button" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="theme-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="theme-track"><span class="theme-thumb"></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-kicker reveal" data-i18n="heroKicker">虛構人物電子名片</div>
+      <h1 class="hero-title reveal">
+        <span data-i18n="heroName">Mira Chen</span>
+        <span data-i18n="heroLine">把靈感變成會呼吸的互動作品。</span>
+      </h1>
+      <p class="hero-intro reveal" data-i18n="heroIntro">
+        台北出生的創意工程師，熱愛攝影、城市漫遊、生成藝術與咖啡。她擅長把冷靜的產品思維，包進帶有溫度的視覺敘事。
+      </p>
+      <div class="hero-actions reveal">
+        <a class="primary-link magnetic" href="#contact" data-i18n="heroCta">開始合作</a>
+        <a class="secondary-link magnetic" href="#about" data-i18n="heroSecond">認識 Mira</a>
+      </div>
+
+      <div class="stage reveal" aria-label="Mira Chen 主視覺">
+        <div class="stage-halo halo-one"></div>
+        <div class="stage-halo halo-two"></div>
+        <div class="portrait-frame magnetic">
+          <img
+            src="assets/mira-q-avatar.svg"
+            alt="虛構人物 Mira Chen 的 Q 版主視覺插畫">
+        </div>
+        <div class="orbit orbit-a"><span>UX</span></div>
+        <div class="orbit orbit-b"><span>AI</span></div>
+        <div class="orbit orbit-c"><span>35mm</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="興趣與專長跑馬燈">
+      <div class="ticker-track">
+        <span data-i18n="ticker1">互動設計</span>
+        <span data-i18n="ticker2">生成藝術</span>
+        <span data-i18n="ticker3">城市攝影</span>
+        <span data-i18n="ticker4">咖啡地圖</span>
+        <span data-i18n="ticker5">產品策略</span>
+        <span data-i18n="ticker6">前端動畫</span>
+        <span data-i18n="ticker1">互動設計</span>
+        <span data-i18n="ticker2">生成藝術</span>
+        <span data-i18n="ticker3">城市攝影</span>
+        <span data-i18n="ticker4">咖啡地圖</span>
+      </div>
+    </section>
+
+    <section class="section intro-panel" id="about">
+      <div class="section-heading reveal">
+        <p data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">白天研究使用者，夜晚拍下城市的發光縫隙。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card wide reveal magnetic">
+          <h3 data-i18n="profileTitle">人物設定</h3>
+          <p data-i18n="profileText">
+            Mira 是一位虛構的體驗設計師兼前端創作者。她曾在新創、獨立品牌與文化展覽團隊之間穿梭，習慣用訪談找問題，用原型做決策，再用動畫讓介面更像一場被精心安排的對話。
+          </p>
+        </article>
+        <article class="glass-card reveal magnetic">
+          <h3 data-i18n="interestTitle">興趣</h3>
+          <ul>
+            <li data-i18n="interest1">週末用底片相機拍巷弄招牌</li>
+            <li data-i18n="interest2">收集世界各地的獨立咖啡豆</li>
+            <li data-i18n="interest3">用 JavaScript 做聲音視覺化</li>
+          </ul>
+        </article>
+        <article class="glass-card reveal magnetic">
+          <h3 data-i18n="infoTitle">基本資料</h3>
+          <dl class="info-list">
+            <div><dt data-i18n="infoLocation">地點</dt><dd data-i18n="infoLocationValue">台北 / 東京短居</dd></div>
+            <div><dt data-i18n="infoRole">職稱</dt><dd data-i18n="infoRoleValue">Creative Technologist</dd></div>
+            <div><dt data-i18n="infoStatus">狀態</dt><dd data-i18n="infoStatusValue">開放 2026 Q3 合作</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="section numbers">
+      <div class="metric reveal">
+        <strong data-count="42">0</strong>
+        <span data-i18n="metricProjects">件概念專案</span>
+      </div>
+      <div class="metric reveal">
+        <strong data-count="18">0</strong>
+        <span data-i18n="metricExhibits">場展覽互動</span>
+      </div>
+      <div class="metric reveal">
+        <strong data-count="7">0</strong>
+        <span data-i18n="metricYears">年跨域經驗</span>
+      </div>
+      <div class="metric reveal">
+        <strong data-count="128">0</strong>
+        <span data-i18n="metricCoffee">杯手沖筆記</span>
+      </div>
+    </section>
+
+    <section class="section" id="milestones">
+      <div class="section-heading reveal">
+        <p data-i18n="milestoneEyebrow">關於我 - 事蹟</p>
+        <h2 data-i18n="milestoneTitle">一些聽起來很像真的虛構里程碑。</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span>2026</span>
+          <h3 data-i18n="m1Title">策劃「城市訊號實驗室」</h3>
+          <p data-i18n="m1Text">把街道聲音轉換成即時光影，展期三週吸引 12,000 名觀眾互動。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2025</span>
+          <h3 data-i18n="m2Title">設計 AI 策展工具 Nebula Board</h3>
+          <p data-i18n="m2Text">協助小型團隊在 48 小時內整理研究素材、生成展示路徑與視覺提案。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2024</span>
+          <h3 data-i18n="m3Title">獲選新銳互動設計 30 人</h3>
+          <p data-i18n="m3Text">以「微互動如何建立信任感」系列作品獲得虛構設計年鑑收錄。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2023</span>
+          <h3 data-i18n="m4Title">建立個人攝影資料庫</h3>
+          <p data-i18n="m4Text">整理 6,400 張城市紋理照片，做為品牌視覺、網頁背景與生成模型參考。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="section-heading reveal">
+        <p data-i18n="galleryEyebrow">視覺片段</p>
+        <h2 data-i18n="galleryTitle">她的世界由玻璃、光、文字和很多不安分的動態組成。</h2>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-card reveal magnetic">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85" alt="抽象建築光影">
+          <figcaption data-i18n="gallery1">城市幾何採樣</figcaption>
+        </figure>
+        <figure class="gallery-card tall reveal magnetic">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" alt="夜晚城市燈光">
+          <figcaption data-i18n="gallery2">夜間資料漫遊</figcaption>
+        </figure>
+        <figure class="gallery-card reveal magnetic">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=85" alt="數位矩陣影像">
+          <figcaption data-i18n="gallery3">生成介面草稿</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <p data-i18n="contactEyebrow">聯絡我</p>
+        <h2 data-i18n="contactTitle">有網站、展覽、品牌互動或奇怪但迷人的想法嗎？</h2>
+        <p data-i18n="contactText">寄封信給 Mira，或在社群軟體上丟一段靈感。她通常會在一杯冰美式的時間內回覆。</p>
+        <div class="contact-links">
+          <a class="magnetic" href="mailto:mira.chen@example.com">mira.chen@example.com</a>
+          <a class="magnetic" href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+          <a class="magnetic" href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="magnetic" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="magnetic" href="https://www.behance.net" target="_blank" rel="noreferrer">Behance</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

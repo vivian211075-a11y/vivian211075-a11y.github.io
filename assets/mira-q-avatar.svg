@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Q版 Mira Chen</title>
+  <desc id="desc">一位短髮、穿白色外套、拿著咖啡杯的 Q 版創意工程師插畫。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="0.48" stop-color="#eef6ff"/>
+      <stop offset="1" stop-color="#fff4fb"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0.15" x2="0.88" y1="0.05" y2="0.9">
+      <stop offset="0" stop-color="#2b2d35"/>
+      <stop offset="0.55" stop-color="#111217"/>
+      <stop offset="1" stop-color="#3b2b46"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8edf5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0071e3"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" rx="42" fill="url(#bg)"/>
+  <circle cx="278" cy="150" r="76" fill="#0071e3" opacity="0.12" filter="url(#soft)"/>
+  <circle cx="916" cy="194" r="108" fill="#a855f7" opacity="0.14" filter="url(#soft)"/>
+  <circle cx="958" cy="570" r="88" fill="#00a878" opacity="0.12" filter="url(#soft)"/>
+
+  <g opacity="0.72">
+    <rect x="132" y="118" width="154" height="42" rx="21" fill="#fff"/>
+    <rect x="914" y="104" width="140" height="42" rx="21" fill="#fff"/>
+    <rect x="812" y="626" width="188" height="42" rx="21" fill="#fff"/>
+  </g>
+
+  <g transform="translate(246 90)" filter="url(#shadow)">
+    <ellipse cx="354" cy="554" rx="292" ry="54" fill="#0f172a" opacity="0.11"/>
+
+    <g transform="translate(190 332)">
+      <path d="M86 78c42-82 118-124 230-124 116 0 194 43 236 129 23 46 34 98 34 156H52c0-61 11-115 34-161z" fill="url(#jacket)"/>
+      <path d="M191 11c30 48 72 72 126 72 53 0 94-24 124-72l62 234H129L191 11z" fill="#f9cdbd"/>
+      <path d="M159 62c40 54 92 81 157 81 66 0 118-27 158-81l22 60c-44 61-104 92-180 92-77 0-137-31-181-92l24-60z" fill="#dfe7f2"/>
+      <path d="M109 104c61 46 130 70 207 70 78 0 147-24 207-70l22 135H87l22-135z" fill="none" stroke="#cbd5e1" stroke-width="8"/>
+      <rect x="214" y="176" width="205" height="74" rx="37" fill="url(#accent)"/>
+      <text x="316" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">Mira</text>
+    </g>
+
+    <g transform="translate(184 18)">
+      <path d="M108 277C61 182 83 82 176 30c69-38 181-36 251 0 95 49 123 148 82 247-25 60-65 95-120 106H228c-55-10-95-46-120-106z" fill="url(#hair)"/>
+      <path d="M93 224c-43 6-70 37-62 78 8 43 44 67 85 54l7-1c-11-40-21-84-30-131z" fill="#f2b7a8"/>
+      <path d="M523 224c43 6 70 37 62 78-8 43-44 67-85 54l-7-1c11-40 21-84 30-131z" fill="#f2b7a8"/>
+      <path d="M111 158c24-79 93-122 199-122 104 0 172 42 196 122 20 69 15 159-16 225-36 76-96 114-180 114s-144-38-180-114c-31-66-37-156-19-225z" fill="#ffd6c8"/>
+      <path d="M111 175c51-1 98-20 140-58 53 51 137 79 251 84-5-67-27-113-66-138-42-26-103-40-184-30-80 10-127 58-141 142z" fill="url(#hair)"/>
+      <path d="M129 204c-2 45-1 83 3 113-26-54-31-109-14-164l11 51z" fill="url(#hair)"/>
+      <path d="M497 203c2 47 1 85-3 114 27-55 32-111 14-166l-11 52z" fill="url(#hair)"/>
+
+      <g>
+        <ellipse cx="231" cy="282" rx="36" ry="42" fill="#fff"/>
+        <ellipse cx="387" cy="282" rx="36" ry="42" fill="#fff"/>
+        <circle cx="239" cy="286" r="18" fill="#14151a"/>
+        <circle cx="379" cy="286" r="18" fill="#14151a"/>
+        <circle cx="247" cy="275" r="6" fill="#fff"/>
+        <circle cx="387" cy="275" r="6" fill="#fff"/>
+      </g>
+
+      <path d="M296 305c-9 20-8 34 4 42 8 5 19 5 27 0" fill="none" stroke="#de9f91" stroke-width="8" stroke-linecap="round"/>
+      <path d="M259 391c32 24 70 24 103 0" fill="none" stroke="#d85d73" stroke-width="11" stroke-linecap="round"/>
+      <circle cx="170" cy="336" r="22" fill="#ff9fb0" opacity="0.52"/>
+      <circle cx="450" cy="336" r="22" fill="#ff9fb0" opacity="0.52"/>
+      <path d="M190 245c29-21 62-22 96-3" fill="none" stroke="#191a20" stroke-width="11" stroke-linecap="round"/>
+      <path d="M335 242c34-19 67-18 96 3" fill="none" stroke="#191a20" stroke-width="11" stroke-linecap="round"/>
+    </g>
+
+    <g transform="translate(696 420)">
+      <path d="M45 22h103c20 0 36 16 36 36v93c0 37-30 67-67 67H76c-37 0-67-30-67-67V58c0-20 16-36 36-36z" fill="#fff" stroke="#d9e2ef" stroke-width="8"/>
+      <path d="M184 78h27c29 0 52 23 52 52s-23 52-52 52h-27" fill="none" stroke="#d9e2ef" stroke-width="18" stroke-linecap="round"/>
+      <path d="M58 74h84" stroke="#0071e3" stroke-width="12" stroke-linecap="round"/>
+      <path d="M58 116h84" stroke="#a855f7" stroke-width="12" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-weight="800">
+    <circle cx="170" cy="566" r="56" fill="#fff" stroke="#e5e7eb" stroke-width="4"/>
+    <text x="170" y="578" text-anchor="middle" font-size="28" fill="#0071e3">UX</text>
+    <circle cx="1034" cy="412" r="62" fill="#fff" stroke="#e5e7eb" stroke-width="4"/>
+    <text x="1034" y="425" text-anchor="middle" font-size="30" fill="#a855f7">AI</text>
+  </g>
+</svg>
